@@ -1,0 +1,916 @@
+{
+ "settings": {
+  "max": 2000,
+  "quality": 82
+ },
+ "files": {
+  "Hero/00-main 2.jpg": {
+   "size": 4516234,
+   "mtime": 1701732321000
+  },
+  "Hero/00-main 3.jpg": {
+   "size": 7284999,
+   "mtime": 1774681111277
+  },
+  "Hero/00-main 4.jpg": {
+   "size": 9329128,
+   "mtime": 1774681132498
+  },
+  "Hero/00-main 5.jpg": {
+   "size": 4966831,
+   "mtime": 1691481058000
+  },
+  "Hero/Enscape_2025-04-13-17-13-06.png": {
+   "size": 3285426,
+   "mtime": 1744531991000
+  },
+  "Hero/mth_som_bun_view01_sunset_a04.jpg": {
+   "size": 8091279,
+   "mtime": 1774681085239
+  },
+  "Hero/page 1.jpeg": {
+   "size": 2146622,
+   "mtime": 1774677744727
+  },
+  "Hero/Picture1.jpg": {
+   "size": 217855,
+   "mtime": 1774678000529
+  },
+  "Hero/Picture2.jpg": {
+   "size": 1643339,
+   "mtime": 1774678025660
+  },
+  "Members/Professor/m_이재민-.jpg": {
+   "size": 300491,
+   "mtime": 1658727179000
+  },
+  "Members/Professor/placelab.docx": {
+   "size": 14377,
+   "mtime": 1774195427616
+  },
+  "Members/Professor/Profile.docx": {
+   "size": 13481,
+   "mtime": 1774197182838
+  },
+  "Members/Researchers/Anar/bio.docx": {
+   "size": 13961,
+   "mtime": 1774580103870
+  },
+  "Members/Researchers/김민석/bio.docx": {
+   "size": 13862,
+   "mtime": 1774268750638
+  },
+  "Members/Researchers/김민석/thumb_uODnTShkmAotFvyCGPhV0.jpg": {
+   "size": 22493,
+   "mtime": 1774573051527
+  },
+  "Members/Researchers/김범석/bio.docx": {
+   "size": 13939,
+   "mtime": 1774580129750
+  },
+  "Members/Researchers/김수민/bio.docx": {
+   "size": 13935,
+   "mtime": 1774580146313
+  },
+  "Members/Researchers/오정한/bio.docx": {
+   "size": 13865,
+   "mtime": 1774268774348
+  },
+  "Members/Researchers/오정한/thumb_gpdhRhAeUcwMcuDwISxj0.png": {
+   "size": 244593,
+   "mtime": 1774573053957
+  },
+  "Members/Researchers/유성경/bio.docx": {
+   "size": 13998,
+   "mtime": 1774268938552
+  },
+  "Members/Researchers/유성경/thumb_NaUXvlNIVjGARdbkUqPu0.png": {
+   "size": 223000,
+   "mtime": 1774573045361
+  },
+  "Members/Researchers/이예준/bio.docx": {
+   "size": 13870,
+   "mtime": 1774268799683
+  },
+  "Members/Researchers/이예준/thumb_txtRduDbqQiEbiNYOkgX0.jpg": {
+   "size": 15914,
+   "mtime": 1774573040039
+  },
+  "Members/Researchers/장우람/bio.docx": {
+   "size": 13882,
+   "mtime": 1774268638417
+  },
+  "Members/Researchers/장우람/thumb_RceIjusvTfjzltekTctX0.jpg": {
+   "size": 19905,
+   "mtime": 1774573042207
+  },
+  "Members/Researchers/정인/bio.docx": {
+   "size": 13913,
+   "mtime": 1774268703985
+  },
+  "Members/Researchers/정인/thumb_JYmdcHjdmgVDtcbNGmWt.jpg": {
+   "size": 4887,
+   "mtime": 1774573061473
+  },
+  "Members/Researchers/채지원/bio.docx": {
+   "size": 13869,
+   "mtime": 1774268721629
+  },
+  "Members/Researchers/채지원/thumb_jAaKYseEqFZSLOAMFekP.jpg": {
+   "size": 6135,
+   "mtime": 1774573059446
+  },
+  "Members/Researchers/하정균/bio.docx": {
+   "size": 13912,
+   "mtime": 1774268634152
+  },
+  "Members/Researchers/하정균/thumb_NYkpvvkHFOwAZAlyRzgP.jpg": {
+   "size": 5513,
+   "mtime": 1774573036773
+  },
+  "News/Custom/ACSP24.jpeg": {
+   "size": 242549,
+   "mtime": 1731328184484
+  },
+  "News/Custom/ACSP24.json": {
+   "size": 84,
+   "mtime": 1774682629539
+  },
+  "News/Custom/ACSP25.jpeg": {
+   "size": 220031,
+   "mtime": 1761348050777
+  },
+  "News/Custom/ACSP25.json": {
+   "size": 103,
+   "mtime": 1774682737740
+  },
+  "News/Custom/osaka.jpeg": {
+   "size": 316954,
+   "mtime": 1726573011936
+  },
+  "News/Custom/osaka.json": {
+   "size": 239,
+   "mtime": 1774651506876
+  },
+  "News/Custom/도시설계공모전2025.jpeg": {
+   "size": 241187,
+   "mtime": 1762588683587
+  },
+  "News/Custom/도시설계공모전2025.json": {
+   "size": 124,
+   "mtime": 1774759084262
+  },
+  "News/Custom/수원.jpeg": {
+   "size": 373472,
+   "mtime": 1745765128461
+  },
+  "News/Custom/수원.json": {
+   "size": 104,
+   "mtime": 1774835613732
+  },
+  "Projects/Design/AgriMuseum/00-abstract.docx": {
+   "size": 13925,
+   "mtime": 1774654014588
+  },
+  "Projects/Design/AgriMuseum/00-main.jpg": {
+   "size": 347230,
+   "mtime": 1774571273791
+  },
+  "Projects/Design/AgriMuseum/info.json": {
+   "size": 1294,
+   "mtime": 1780553089954
+  },
+  "Projects/Design/AgriMuseum/page 11.jpg": {
+   "size": 353827,
+   "mtime": 1774571320535
+  },
+  "Projects/Design/AgriMuseum/page 14.jpg": {
+   "size": 240290,
+   "mtime": 1774571311320
+  },
+  "Projects/Design/AgriMuseum/page 17.jpg": {
+   "size": 407045,
+   "mtime": 1774571297938
+  },
+  "Projects/Design/AgriMuseum/page 6.jpg": {
+   "size": 289523,
+   "mtime": 1774571344775
+  },
+  "Projects/Design/AgriMuseum/page 8.jpg": {
+   "size": 168367,
+   "mtime": 1774571331540
+  },
+  "Projects/Design/Almaty/00-abstract.docx": {
+   "size": 13447,
+   "mtime": 1774265570511
+  },
+  "Projects/Design/Almaty/00-main.jpg": {
+   "size": 145441,
+   "mtime": 1506393977000
+  },
+  "Projects/Design/Almaty/FULL DESIGN REPORT_A3_CROPS (dragged) 2.jpg": {
+   "size": 687979,
+   "mtime": 1774681719067
+  },
+  "Projects/Design/Almaty/FULL DESIGN REPORT_A3_CROPS (dragged) 3.jpg": {
+   "size": 625393,
+   "mtime": 1774681740482
+  },
+  "Projects/Design/Almaty/FULL DESIGN REPORT_A3_CROPS (dragged) 4.jpg": {
+   "size": 620559,
+   "mtime": 1774681761100
+  },
+  "Projects/Design/Almaty/info.json": {
+   "size": 1124,
+   "mtime": 1780553089957
+  },
+  "Projects/Design/Almaty/Picture1.jpg": {
+   "size": 659586,
+   "mtime": 1774570628393
+  },
+  "Projects/Design/Bahrain/00-abstract.docx": {
+   "size": 13272,
+   "mtime": 1774654029056
+  },
+  "Projects/Design/Bahrain/00-main.jpg": {
+   "size": 448374,
+   "mtime": 1774570522898
+  },
+  "Projects/Design/Bahrain/illustrated site plan 30-06-07 copy.jpg": {
+   "size": 916935,
+   "mtime": 1774570572411
+  },
+  "Projects/Design/Bahrain/IMG_3848 copy.jpg": {
+   "size": 534808,
+   "mtime": 1774570594639
+  },
+  "Projects/Design/Bahrain/info.json": {
+   "size": 926,
+   "mtime": 1780553089959
+  },
+  "Projects/Design/Busan/00-abstract.docx": {
+   "size": 13826,
+   "mtime": 1774265692957
+  },
+  "Projects/Design/Busan/00-main.jpg": {
+   "size": 716139,
+   "mtime": 1774570658453
+  },
+  "Projects/Design/Busan/2012.08.21_WATERFRONT SECTION.jpg": {
+   "size": 399494,
+   "mtime": 1774225573576
+  },
+  "Projects/Design/Busan/2012.09.25_ILLUSTRATIVE PLAN.jpg": {
+   "size": 407757,
+   "mtime": 1774570692543
+  },
+  "Projects/Design/Busan/info.json": {
+   "size": 1230,
+   "mtime": 1774680346852
+  },
+  "Projects/Design/Busan/mth_som_bun_view01_sunset_a04.jpg": {
+   "size": 852760,
+   "mtime": 1774570722820
+  },
+  "Projects/Design/Chicago Riverfront/00-abstract.docx": {
+   "size": 13583,
+   "mtime": 1774265748976
+  },
+  "Projects/Design/Chicago Riverfront/00-main.jpg": {
+   "size": 931860,
+   "mtime": 1507168340000
+  },
+  "Projects/Design/Chicago Riverfront/020_WEB_Ross_Barney_Riverwalk_Extension_Kate_Joyce_Studios_7801.jpg": {
+   "size": 612075,
+   "mtime": 1507168595000
+  },
+  "Projects/Design/Chicago Riverfront/IMG_9033.jpg": {
+   "size": 363040,
+   "mtime": 1774570756122
+  },
+  "Projects/Design/Chicago Riverfront/info.json": {
+   "size": 846,
+   "mtime": 1780553089962
+  },
+  "Projects/Design/Guangzhou/00-abstract.docx": {
+   "size": 13576,
+   "mtime": 1774654120361
+  },
+  "Projects/Design/Guangzhou/BG-path_final_revised_burn.jpg": {
+   "size": 401985,
+   "mtime": 1774570787613
+  },
+  "Projects/Design/Guangzhou/info.json": {
+   "size": 854,
+   "mtime": 1780553089964
+  },
+  "Projects/Design/Keumchun/00-abstract.docx": {
+   "size": 13924,
+   "mtime": 1774678987183
+  },
+  "Projects/Design/Keumchun/Enscape_2025-04-13-17-12-34.png": {
+   "size": 3248937,
+   "mtime": 1744531960000
+  },
+  "Projects/Design/Keumchun/Enscape_2025-04-13-17-13-06.png": {
+   "size": 3285426,
+   "mtime": 1744531991000
+  },
+  "Projects/Design/Keumchun/info.json": {
+   "size": 1057,
+   "mtime": 1780553089968
+  },
+  "Projects/Design/Mokdong/00-abstract.docx": {
+   "size": 13880,
+   "mtime": 1774654333197
+  },
+  "Projects/Design/Mokdong/00-main.jpg": {
+   "size": 631918,
+   "mtime": 1774571408746
+  },
+  "Projects/Design/Mokdong/info.json": {
+   "size": 999,
+   "mtime": 1780553089972
+  },
+  "Projects/Design/Mokdong/제안서 계획.jpg": {
+   "size": 562735,
+   "mtime": 1774571394717
+  },
+  "Projects/Design/Mokdong/제안서 계획10.jpg": {
+   "size": 460684,
+   "mtime": 1774571375977
+  },
+  "Projects/Design/Nanjing/00-abstract.docx": {
+   "size": 13701,
+   "mtime": 1774654365812
+  },
+  "Projects/Design/Nanjing/00-main.jpg": {
+   "size": 813464,
+   "mtime": 1774570817205
+  },
+  "Projects/Design/Nanjing/Canal Moviestar final credits and copyright by MIR.jpg": {
+   "size": 301767,
+   "mtime": 1774570838867
+  },
+  "Projects/Design/Nanjing/Drop Me Off Here Please  final credits and copyright by MIR.jpg": {
+   "size": 410128,
+   "mtime": 1774570857530
+  },
+  "Projects/Design/Nanjing/FROM-WEST.jpg": {
+   "size": 231680,
+   "mtime": 1774570879381
+  },
+  "Projects/Design/Nanjing/info.json": {
+   "size": 1116,
+   "mtime": 1780553089975
+  },
+  "Projects/Design/Noryangjin/00-abstract.docx": {
+   "size": 13902,
+   "mtime": 1774654524587
+  },
+  "Projects/Design/Noryangjin/00-main.jpg": {
+   "size": 631492,
+   "mtime": 1774571157212
+  },
+  "Projects/Design/Noryangjin/20200624 AA.jpg": {
+   "size": 488695,
+   "mtime": 1774571190483
+  },
+  "Projects/Design/Noryangjin/20200624 BEV.jpg": {
+   "size": 269621,
+   "mtime": 1774571219700
+  },
+  "Projects/Design/Noryangjin/info.json": {
+   "size": 1077,
+   "mtime": 1780553089978
+  },
+  "Projects/Design/Noryangjin/v05 - 副本.jpg": {
+   "size": 688910,
+   "mtime": 1774571242529
+  },
+  "Projects/Design/Seochogu/00-abstract.docx": {
+   "size": 14014,
+   "mtime": 1774655235336
+  },
+  "Projects/Design/Seochogu/00-main.png": {
+   "size": 1033046,
+   "mtime": 1774571504874
+  },
+  "Projects/Design/Seochogu/2025.10.01_Illustrative Plan.jpg": {
+   "size": 810621,
+   "mtime": 1774571529511
+  },
+  "Projects/Design/Seochogu/Enscape_2025-10-01-05-17-32.png": {
+   "size": 863947,
+   "mtime": 1774571511913
+  },
+  "Projects/Design/Seochogu/Enscape_2025-10-01-05-18-33.png": {
+   "size": 1081172,
+   "mtime": 1774571488922
+  },
+  "Projects/Design/Seochogu/Enscape_2025-11-10-14-06-45.png": {
+   "size": 1021948,
+   "mtime": 1774571466623
+  },
+  "Projects/Design/Seochogu/Enscape_2025-11-10-14-10-23.png": {
+   "size": 1085433,
+   "mtime": 1774571453377
+  },
+  "Projects/Design/Seochogu/info.json": {
+   "size": 1168,
+   "mtime": 1780553089982
+  },
+  "Projects/Design/Shindorim/00-abstract.docx": {
+   "size": 13942,
+   "mtime": 1774655044873
+  },
+  "Projects/Design/Shindorim/00-main.jpeg": {
+   "size": 396350,
+   "mtime": 1774571767542
+  },
+  "Projects/Design/Shindorim/info.json": {
+   "size": 953,
+   "mtime": 1780553089986
+  },
+  "Projects/Design/Shindorim/page 2.jpeg": {
+   "size": 632698,
+   "mtime": 1774571757780
+  },
+  "Projects/Design/Shindorim/page 3.jpeg": {
+   "size": 615182,
+   "mtime": 1774571749016
+  },
+  "Projects/Design/Shindorim/page 4.jpeg": {
+   "size": 326816,
+   "mtime": 1774571740677
+  },
+  "Projects/Design/Shindorim/page 5.jpeg": {
+   "size": 300197,
+   "mtime": 1774571711060
+  },
+  "Projects/Design/Shindorim/page 6.jpeg": {
+   "size": 304001,
+   "mtime": 1774571701357
+  },
+  "Projects/Design/Shindorim/page 7.jpeg": {
+   "size": 349397,
+   "mtime": 1774571680491
+  },
+  "Projects/Design/Shindorim/page 8.jpeg": {
+   "size": 338470,
+   "mtime": 1774571722591
+  },
+  "Projects/Design/Shindorim/page 9.jpeg": {
+   "size": 319337,
+   "mtime": 1774571663483
+  },
+  "Projects/Design/Songpa/00-abstract.docx": {
+   "size": 13729,
+   "mtime": 1774655035650
+  },
+  "Projects/Design/Songpa/00-main.jpg": {
+   "size": 524827,
+   "mtime": 1774571634359
+  },
+  "Projects/Design/Songpa/diagram_plaza-01.jpg": {
+   "size": 271958,
+   "mtime": 1774571617964
+  },
+  "Projects/Design/Songpa/info.json": {
+   "size": 936,
+   "mtime": 1780553089990
+  },
+  "Projects/Design/Songpa/Picture.jpg": {
+   "size": 391415,
+   "mtime": 1774571598494
+  },
+  "Projects/Design/Songpa/Picture1.jpg": {
+   "size": 280895,
+   "mtime": 1774571561754
+  },
+  "Projects/Design/Triangle/00-abstract.docx": {
+   "size": 13820,
+   "mtime": 1774679134817
+  },
+  "Projects/Design/Triangle/Enscape_2024-11-02-15-40-34.png": {
+   "size": 3180240,
+   "mtime": 1730529640000
+  },
+  "Projects/Design/Triangle/Enscape_2024-11-02-16-23-52.png": {
+   "size": 2945363,
+   "mtime": 1730532238000
+  },
+  "Projects/Design/Triangle/Enscape_2024-11-02-16-37-48.png": {
+   "size": 2962896,
+   "mtime": 1730533075000
+  },
+  "Projects/Design/Triangle/info.json": {
+   "size": 851,
+   "mtime": 1780553089993
+  },
+  "Projects/Design/ULI/00-abstract.docx": {
+   "size": 13991,
+   "mtime": 1774680650213
+  },
+  "Projects/Design/ULI/00-main.jpg": {
+   "size": 295945,
+   "mtime": 1774570961060
+  },
+  "Projects/Design/ULI/2_17450_Kai Tak Prism_SitePlan.jpg": {
+   "size": 939043,
+   "mtime": 1774570902794
+  },
+  "Projects/Design/ULI/6_17450_Kai Tak Prism_Vig2 copy.jpg": {
+   "size": 371026,
+   "mtime": 1774570989138
+  },
+  "Projects/Design/ULI/info.json": {
+   "size": 1295,
+   "mtime": 1780553089995
+  },
+  "Projects/Design/ULI/page 1 copy.jpg": {
+   "size": 992600,
+   "mtime": 1774571031021
+  },
+  "Projects/Design/ULI/page 2 copy.jpg": {
+   "size": 843621,
+   "mtime": 1774571070449
+  },
+  "Projects/Design/Wuxi/00-abstract.docx": {
+   "size": 13204,
+   "mtime": 1774265949834
+  },
+  "Projects/Design/Wuxi/00-main.jpg": {
+   "size": 522163,
+   "mtime": 1774571106780
+  },
+  "Projects/Design/Wuxi/info.json": {
+   "size": 789,
+   "mtime": 1780553089997
+  },
+  "Projects/Design/Yeouido Park/00-abstract.docx": {
+   "size": 13020,
+   "mtime": 1774266235188
+  },
+  "Projects/Design/Yeouido Park/00-main.jpg": {
+   "size": 490255,
+   "mtime": 1774571866995
+  },
+  "Projects/Design/Yeouido Park/2022.03.28_Circle_section [Converted]-01.jpg": {
+   "size": 124195,
+   "mtime": 1774571850495
+  },
+  "Projects/Design/Yeouido Park/bubbles axon [Converted]-01.jpg": {
+   "size": 170556,
+   "mtime": 1774571817620
+  },
+  "Projects/Design/Yeouido Park/info.json": {
+   "size": 301,
+   "mtime": 1780553089999
+  },
+  "Projects/Design/Yeouido Park/wa_elev_1 [Converted]-01.jpg": {
+   "size": 135163,
+   "mtime": 1774571839563
+  },
+  "Projects/Design/Yeouido Park/wa_elev_2 [Converted]-01.jpg": {
+   "size": 112359,
+   "mtime": 1774571801120
+  },
+  "Projects/Design/Yonhui Bridge/00-abstract.docx": {
+   "size": 14550,
+   "mtime": 1774266306101
+  },
+  "Projects/Design/Yonhui Bridge/00-main.jpg": {
+   "size": 310325,
+   "mtime": 1774571989261
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC2.jpg": {
+   "size": 400036,
+   "mtime": 1774571970256
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC3.jpg": {
+   "size": 275559,
+   "mtime": 1774571942860
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC4.jpg": {
+   "size": 286590,
+   "mtime": 1774571921843
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC6.jpg": {
+   "size": 365207,
+   "mtime": 1774571912203
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC7.jpg": {
+   "size": 249309,
+   "mtime": 1774571936670
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC8.jpg": {
+   "size": 207287,
+   "mtime": 1774571955455
+  },
+  "Projects/Design/Yonhui Bridge/01-Site Analysis_연희IC9.jpg": {
+   "size": 185298,
+   "mtime": 1774571899566
+  },
+  "Projects/Design/Yonhui Bridge/info.json": {
+   "size": 844,
+   "mtime": 1780553090004
+  },
+  "Projects/Design/Youngdeungpo/00-abstract.docx": {
+   "size": 13879,
+   "mtime": 1774655401320
+  },
+  "Projects/Design/Youngdeungpo/00-main.jpg": {
+   "size": 349562,
+   "mtime": 1774572082026
+  },
+  "Projects/Design/Youngdeungpo/01-plan.jpg": {
+   "size": 749967,
+   "mtime": 1774572065349
+  },
+  "Projects/Design/Youngdeungpo/03-view.png": {
+   "size": 1170317,
+   "mtime": 1774274666088
+  },
+  "Projects/Design/Youngdeungpo/info.json": {
+   "size": 992,
+   "mtime": 1780553090008
+  },
+  "Projects/Design/Youngdeungpo/Picture1.jpg": {
+   "size": 408030,
+   "mtime": 1774572016521
+  },
+  "Projects/Research/127/00-abstract.docx": {
+   "size": 13482,
+   "mtime": 1774266711295
+  },
+  "Projects/Research/127/00-main.jpg": {
+   "size": 536707,
+   "mtime": 1774572181486
+  },
+  "Projects/Research/127/127-2.jpg": {
+   "size": 245134,
+   "mtime": 1774572169742
+  },
+  "Projects/Research/127/info.json": {
+   "size": 1007,
+   "mtime": 1780553090010
+  },
+  "Projects/Research/127/lee-et-al-2024-revisiting-building-height-restriction-policy-in-the-historic-center-of-seoul-exploring-performance page 1353.jpeg": {
+   "size": 223130,
+   "mtime": 1774572128375
+  },
+  "Projects/Research/127/Main Shot copy.jpg": {
+   "size": 428950,
+   "mtime": 1774572157429
+  },
+  "Projects/Research/127/palace.jpg": {
+   "size": 616137,
+   "mtime": 1774572144460
+  },
+  "Projects/Research/127/VPT_CUM.jpg": {
+   "size": 591620,
+   "mtime": 1774572113630
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/00-abstract.docx": {
+   "size": 13427,
+   "mtime": 1774266545718
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/00-main.jpg": {
+   "size": 121650,
+   "mtime": 1774572320820
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/01-paper cover.jpg": {
+   "size": 357790,
+   "mtime": 1774572308953
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Figure 8 - ED bldg by FAR.jpg": {
+   "size": 203291,
+   "mtime": 1774572297488
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/info.json": {
+   "size": 1194,
+   "mtime": 1780553090012
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Map XX - bldgPERcapita.jpg": {
+   "size": 273263,
+   "mtime": 1774572284635
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Map XX - ED bldg.jpg": {
+   "size": 269156,
+   "mtime": 1774572250001
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Map XX - ED per capita.jpg": {
+   "size": 263878,
+   "mtime": 1774572223318
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Map XX - ED site.jpg": {
+   "size": 264374,
+   "mtime": 1774572242247
+  },
+  "Projects/Research/Building emergy analysis of Manhattan/Map XX - transpoPERcapita.jpg": {
+   "size": 248139,
+   "mtime": 1774572275012
+  },
+  "Projects/Research/EEC/00-abstract.docx": {
+   "size": 13471,
+   "mtime": 1774266948721
+  },
+  "Projects/Research/EEC/00-main.jpg": {
+   "size": 189410,
+   "mtime": 1774572365073
+  },
+  "Projects/Research/EEC/F2-EEC.jpg": {
+   "size": 35531,
+   "mtime": 1774225543000
+  },
+  "Projects/Research/EEC/info.json": {
+   "size": 1062,
+   "mtime": 1780553090014
+  },
+  "Projects/Research/EEC/Lee,2024_Exploring entry-exit correlation coefﬁcient (EEC) as new quantitative social activities performance measurement of public space page 1.jpeg": {
+   "size": 285359,
+   "mtime": 1774572347775
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/00-abstract.docx": {
+   "size": 13751,
+   "mtime": 1774267165184
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/00-main.jpg": {
+   "size": 300181,
+   "mtime": 1774572425493
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/01-paper cover.jpg": {
+   "size": 320251,
+   "mtime": 1774572413864
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/diagram  4.jpg": {
+   "size": 261636,
+   "mtime": 1774572403292
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/diagram  5.jpg": {
+   "size": 244721,
+   "mtime": 1774572395598
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/diagram  8.jpg": {
+   "size": 498300,
+   "mtime": 1774572380863
+  },
+  "Projects/Research/Exploring Walking Behavior in the Streets of New York City Using Hourly Pedestrian Count Data/info.json": {
+   "size": 1117,
+   "mtime": 1780553090017
+  },
+  "Projects/Research/Hidden Cities/00-abstract.docx": {
+   "size": 13431,
+   "mtime": 1774267224180
+  },
+  "Projects/Research/Hidden Cities/00-main.jpg": {
+   "size": 209227,
+   "mtime": 1774572482347
+  },
+  "Projects/Research/Hidden Cities/14-152.jpg": {
+   "size": 171907,
+   "mtime": 1774572473450
+  },
+  "Projects/Research/Hidden Cities/info.json": {
+   "size": 1109,
+   "mtime": 1780553090019
+  },
+  "Projects/Research/Hidden Cities/insert6A.jpg": {
+   "size": 221859,
+   "mtime": 1774572462721
+  },
+  "Projects/Research/Hidden Cities/insert6A7.jpg": {
+   "size": 225424,
+   "mtime": 1774572444684
+  },
+  "Projects/Research/Measuring public service quality/00-abstract.docx": {
+   "size": 13649,
+   "mtime": 1774267365903
+  },
+  "Projects/Research/Measuring public service quality/00-main.jpg": {
+   "size": 428868,
+   "mtime": 1774572543573
+  },
+  "Projects/Research/Measuring public service quality/01-paper cover.jpg": {
+   "size": 300642,
+   "mtime": 1774572527374
+  },
+  "Projects/Research/Measuring public service quality/info.json": {
+   "size": 1600,
+   "mtime": 1780553090021
+  },
+  "Projects/Research/Measuring public service quality/MEDHHIvsLog10ED-land.jpg": {
+   "size": 170429,
+   "mtime": 1774572515310
+  },
+  "Projects/Research/Measuring public service quality/PA-Empower Density & Neighborhood Index.jpg": {
+   "size": 179912,
+   "mtime": 1774572504882
+  },
+  "Projects/Research/Metabolism of Urban Location/00-abstract.docx": {
+   "size": 13409,
+   "mtime": 1774267542292
+  },
+  "Projects/Research/Metabolism of Urban Location/00-main.jpg": {
+   "size": 284308,
+   "mtime": 1774572560153
+  },
+  "Projects/Research/Metabolism of Urban Location/info.json": {
+   "size": 1132,
+   "mtime": 1780553090024
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/00-abstract.docx": {
+   "size": 11019,
+   "mtime": 1774267902348
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/00-main.jpg": {
+   "size": 127820,
+   "mtime": 1774572620498
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/01-paper cover.jpg": {
+   "size": 306898,
+   "mtime": 1774572611231
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/Figure2.jpg": {
+   "size": 245099,
+   "mtime": 1553239252000
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/Figure3.jpg": {
+   "size": 396989,
+   "mtime": 1553239272000
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/Figure4-Emergy per capita by number of floors.jpg": {
+   "size": 164491,
+   "mtime": 1774572587075
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/Figure5-Emergy per capita by Floor Area Ratio.jpg": {
+   "size": 193210,
+   "mtime": 1774572580984
+  },
+  "Projects/Research/Right-Sizing Cities for Maximum Power/info.json": {
+   "size": 931,
+   "mtime": 1780553090026
+  },
+  "Projects/Research/Spatial concentration of urban assets in the Philadelphia region/00-abstract.docx": {
+   "size": 13242,
+   "mtime": 1774267623695
+  },
+  "Projects/Research/Spatial concentration of urban assets in the Philadelphia region/01-paper cover.jpg": {
+   "size": 299506,
+   "mtime": 1774572656805
+  },
+  "Projects/Research/Spatial concentration of urban assets in the Philadelphia region/Fig2.1_Emergy Intensity of Assets and Annual Flows.jpg": {
+   "size": 68999,
+   "mtime": 1774225557920
+  },
+  "Projects/Research/Spatial concentration of urban assets in the Philadelphia region/Flows_perMeter.jpg": {
+   "size": 163477,
+   "mtime": 1774572641043
+  },
+  "Projects/Research/Spatial concentration of urban assets in the Philadelphia region/info.json": {
+   "size": 875,
+   "mtime": 1780553090028
+  },
+  "Projects/Research/Understanding volume and correlations of automated walk count- Predictors for necessary, optional, and social activities in Dilworth Park/00-abstract.docx": {
+   "size": 13713,
+   "mtime": 1774267688679
+  },
+  "Projects/Research/Understanding volume and correlations of automated walk count- Predictors for necessary, optional, and social activities in Dilworth Park/00-main.jpg": {
+   "size": 323653,
+   "mtime": 1774572688129
+  },
+  "Projects/Research/Understanding volume and correlations of automated walk count- Predictors for necessary, optional, and social activities in Dilworth Park/01-paper cover.jpg": {
+   "size": 182436,
+   "mtime": 1774572681080
+  },
+  "Projects/Research/Understanding volume and correlations of automated walk count- Predictors for necessary, optional, and social activities in Dilworth Park/Figure 2-observation point map.jpg": {
+   "size": 264220,
+   "mtime": 1774572673241
+  },
+  "Projects/Research/Understanding volume and correlations of automated walk count- Predictors for necessary, optional, and social activities in Dilworth Park/info.json": {
+   "size": 1108,
+   "mtime": 1780553090031
+  },
+  "Projects/Research/Urban design in underground public spaces_lessons from Moscow Metro/00-abstract.docx": {
+   "size": 13560,
+   "mtime": 1774267772811
+  },
+  "Projects/Research/Urban design in underground public spaces_lessons from Moscow Metro/00-main.jpg": {
+   "size": 308089,
+   "mtime": 1774572732137
+  },
+  "Projects/Research/Urban design in underground public spaces_lessons from Moscow Metro/01-paper cover.jpg": {
+   "size": 413375,
+   "mtime": 1774572714644
+  },
+  "Projects/Research/Urban design in underground public spaces_lessons from Moscow Metro/info.json": {
+   "size": 1227,
+   "mtime": 1780553090033
+  },
+  "Projects/Research/Urban design in underground public spaces_lessons from Moscow Metro/Pic2.jpg": {
+   "size": 482813,
+   "mtime": 1774572707295
+  }
+ }
+}

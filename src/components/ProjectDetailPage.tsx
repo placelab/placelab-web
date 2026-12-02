@@ -1,23 +1,21 @@
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { getProjectWithGallery, getProjects } from '@/lib/dropbox';
+import { getProjectWithGallery, getProjects } from '@/lib/content';
 
 interface Props {
   category: 'research' | 'design';
   slug: string;
 }
 
-export default async function ProjectDetailPage({ category, slug }: Props) {
-  const [result, allProjects] = await Promise.all([
-    getProjectWithGallery(category, slug),
-    getProjects(category),
-  ]);
+export default function ProjectDetailPage({ category, slug }: Props) {
+  const result = getProjectWithGallery(category, slug);
+  const allProjects = getProjects(category);
   if (!result) notFound();
 
   const { project, gallery, abstract } = result;
 
-  const currentIndex = allProjects.findIndex(p => p.slug === slug);
+  const currentIndex = allProjects.findIndex(p => p.slug === project.slug);
   const prevProject = currentIndex > 0 ? allProjects[currentIndex - 1] : null;
   const nextProject = currentIndex < allProjects.length - 1 ? allProjects[currentIndex + 1] : null;
 

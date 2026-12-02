@@ -1,8 +1,6 @@
 import Image from 'next/image';
-import { getMembers } from '@/lib/dropbox';
+import { getMembers } from '@/lib/content';
 import type { MemberData } from '@/lib/types';
-
-export const revalidate = 3600;
 
 const ROLE_ORDER: Record<string, number> = {
   phd:                   1,
@@ -23,8 +21,8 @@ function sortResearchers(members: MemberData[]): MemberData[] {
   });
 }
 
-export default async function AboutPage() {
-  const { professors, researchers, labIntro } = await getMembers();
+export default function AboutPage() {
+  const { professors, researchers, labIntro } = getMembers();
   const sorted = sortResearchers(researchers);
 
   return (

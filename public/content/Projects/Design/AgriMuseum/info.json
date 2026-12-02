@@ -1,0 +1,21 @@
+{
+  "title": "MoA: Museum of Agriculture",
+  "abstract": "농업은 프로세스 그 자체이다. 농업은 인간이 발명한 것이 아니라 자연 현상인 식물과 동물의 생장과정을 인간에게 경제적으로 유리한 부분만 취사선택하여 산업화한 결과물이다. 농업은 자연현상을 거스르는 것이 아니기 때문에 일련의 생장 프로세스를 이해하는 것이 중요하다. 하지만 기존의 농업박물관은 이런 프로세스와 인간의 참여를 배제한 채 농업을 박제한 형태로 관람객에게 제공했다. MoA: Museum of Agriculture는 죽거나 갖힌 농업이 아니라 살아있는 작물을 직접 보고 만질 수 있으며 농업 전반의 프로세스를 살펴볼 수 있도록 계획하였다. 농업에 관련된 지식과 정보를 모으고 도시농업에 관심있는 사람도 모으는 공간 을 제공하는 것이 본 계획의 목표이다.",
+  "team": {
+    "members": [
+      {
+        "role": "Designer in Charge",
+        "name": "Jae Min Lee, Justin Lim, Hyeon Ji Lim"
+      },
+      {
+        "role": "Architect of Record",
+        "name": "Jin Hwan Kim"
+      },
+      {
+        "role": "Landscape Architect",
+        "name": "Hong Ga Jeong"
+      }
+    ]
+  },
+  "category": "Design"
+}

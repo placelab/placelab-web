@@ -1,108 +1,55 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import { getStoredNews, type NewsPost } from '@/lib/content';
 
-export const dynamic = 'force-dynamic';
+// 인스타그램 최신 글은 Behold 피드에서 1시간마다 다시 가져온다
+export const revalidate = 3600;
 
-interface Post {
+type Post = NewsPost;
+
+interface BeholdPost {
   mediaUrl: string;
-  permalink?: string;
+  thumbnailUrl?: string;
   caption?: string;
   timestamp: string;
+  permalink: string;
+  sizes?: { small?: { mediaUrl: string }; medium?: { mediaUrl: string } };
 }
 
-async function getDropboxToken(): Promise<string> {
-  const refresh = process.env.DROPBOX_REFRESH_TOKEN;
-  const key = process.env.DROPBOX_APP_KEY;
-  const secret = process.env.DROPBOX_APP_SECRET;
-  if (refresh && key && secret) {
-    const r = await fetch('https://api.dropboxapi.com/oauth2/token', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: refresh, client_id: key, client_secret: secret }),
-      cache: 'no-store',
-    });
-    if (r.ok) return (await r.json()).access_token as string;
-  }
-  return process.env.DROPBOX_ACCESS_TOKEN ?? '';
-}
-
-/** non-ASCII(한글 등)를 유니코드 이스케이프로 변환 — Dropbox API 헤더 요구사항 */
-function toAsciiHeader(obj: unknown): string {
-  return JSON.stringify(obj).replace(/[\u0080-\uFFFF]/g, (c) =>
-    `\\u${c.charCodeAt(0).toString(16).padStart(4, '0')}`
-  );
-}
-
-async function downloadJson<T>(token: string, path: string): Promise<T | null> {
+/** Behold 피드의 최신 인스타그램 글 (BEHOLD_FEED_ID 미설정·오류 시 빈 목록) */
+async function getLiveInstagramPosts(): Promise<Post[]> {
+  const feed = process.env.BEHOLD_FEED_ID;
+  if (!feed) return [];
+  const url = feed.startsWith('http') ? feed : `https://feeds.behold.so/${feed}`;
   try {
-    const res = await fetch('https://content.dropboxapi.com/2/files/download', {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Dropbox-API-Arg': toAsciiHeader({ path }),
-      },
-      cache: 'no-store',
-    });
-    if (!res.ok) return null;
-    return await res.json() as T;
-  } catch {
-    return null;
-  }
-}
-
-/** instagram-posts.json에서 인스타 포스트 목록 */
-async function getInstagramPosts(token: string): Promise<Post[]> {
-  const data = await downloadJson<Post[]>(token, '/News/instagram-posts.json');
-  return Array.isArray(data) ? data : [];
-}
-
-/** /News/Custom/ 폴더에서 커스텀 포스트 목록 */
-async function getCustomPosts(token: string): Promise<Post[]> {
-  try {
-    const listRes = await fetch('https://api.dropboxapi.com/2/files/list_folder', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ path: '/News/Custom' }),
-      cache: 'no-store',
-    });
-    if (!listRes.ok) return [];
-
-    const listData = await listRes.json();
-    const entries: { '.tag': string; name: string; path_display: string }[] = listData.entries ?? [];
-
-    // 이미지 파일 목록
-    const imageFiles = entries.filter(e =>
-      e['.tag'] === 'file' && /\.(jpg|jpeg|png|gif|webp|avif)$/i.test(e.name)
-    );
-
-    const posts = await Promise.all(imageFiles.map(async (img) => {
-      const baseName = img.name.replace(/\.[^.]+$/, '');
-      const jsonPath = img.path_display.replace(/\.[^.]+$/, '.json');
-
-      // 사이드카 JSON: { caption, date, link }
-      const meta = await downloadJson<{ caption?: string; date?: string; link?: string }>(token, jsonPath);
-
-      return {
-        mediaUrl: `/api/image?path=${encodeURIComponent(img.path_display)}`,
-        permalink: meta?.link,
-        caption: meta?.caption ?? baseName,
-        timestamp: meta?.date ? new Date(meta.date).toISOString() : new Date(0).toISOString(),
-      } as Post;
-    }));
-
-    return posts;
+    const res = await fetch(url, { next: { revalidate: 3600 } });
+    if (!res.ok) return [];
+    const data = await res.json();
+    const posts: BeholdPost[] = Array.isArray(data) ? data : Array.isArray(data?.posts) ? data.posts : [];
+    return posts
+      .filter((p) => p?.permalink)
+      .map((p) => ({
+        mediaUrl: p.sizes?.medium?.mediaUrl ?? p.sizes?.small?.mediaUrl ?? p.thumbnailUrl ?? p.mediaUrl,
+        permalink: p.permalink,
+        caption: p.caption,
+        timestamp: p.timestamp,
+      }));
   } catch {
     return [];
   }
 }
 
 export default async function NewsPage() {
-  const token = await getDropboxToken();
+  const { archive, custom: customPosts } = getStoredNews();
+  const live = await getLiveInstagramPosts();
 
-  const [instagramPosts, customPosts] = await Promise.all([
-    token ? getInstagramPosts(token) : Promise.resolve([]),
-    token ? getCustomPosts(token) : Promise.resolve([]),
-  ]);
+  // 최신 피드 + 보관분 (같은 글은 한 번만, 피드 쪽 정보 우선)
+  const seen = new Set<string>();
+  const instagramPosts = [...live, ...archive].filter((p) => {
+    if (!p.permalink) return true;
+    if (seen.has(p.permalink)) return false;
+    seen.add(p.permalink);
+    return true;
+  });
 
   // 날짜 내림차순 정렬
   const allPosts = [...instagramPosts, ...customPosts].sort(

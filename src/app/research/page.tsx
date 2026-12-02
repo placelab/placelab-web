@@ -1,10 +1,8 @@
-import { getProjects, extractTags } from '@/lib/dropbox';
+import { getProjects, extractTags } from '@/lib/content';
 import ProjectGrid from '@/components/ProjectGrid';
 
-export const revalidate = 3600;
-
-export default async function ResearchPage() {
-  const projects = await getProjects('research');
+export default function ResearchPage() {
+  const projects = getProjects('research');
   const tags = extractTags(projects);
 
   return (

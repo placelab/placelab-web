@@ -1,0 +1,25 @@
+{
+  "title": "Bahrain Science and Technology Park",
+  "abstract": "The Bahrain Science and Technology Park (BSTP) is a place for invention, innovation and advancement. Rather than a typical science park made up of isolated buildings spread throughout the land, the BSTP is organized around distinct neighborhoods. Neighborhoods are grouped to form “The Nuclei” that are based on reasonable and comfortable walking distances in the desert environment. The nuclei are then grouped to form the larger park.",
+  "team": {
+    "members": [
+      {
+        "role": "Partner In Charge",
+        "name": "Philip Enquist"
+      },
+      {
+        "role": "Urban Design Associate",
+        "name": "Elena Stevanato"
+      },
+      {
+        "role": "Urban Designer",
+        "name": "Jae Min Lee, Kartik Shah"
+      },
+      {
+        "role": "Architect",
+        "name": "Andrew Balstor"
+      }
+    ]
+  },
+  "category": "Design"
+}

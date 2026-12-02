@@ -1,0 +1,11 @@
+{
+  "title": null,
+  "abstract": "This paper explores hourly automated pedestrian count data of seven locations in New York City to understand pedestrian walking patterns in cities. Due to practical limitations, such patterns have been studied conceptually; few researchers have explored walking as a continuous, long-term activity. Adopting an automated pedestrian counting method, we documented and observed people walking on city streets and found that unique pedestrian traffic patterns reflect land use, development intensity, and neighborhood characteristics. We observed a threshold of thermal comfort in outdoor activities. People tend to seek shade and avoid solar radiation stronger than 1248 Wh/m2 at an average air temperature of 25 C. Automated collection of detailed pedestrian count data provides a new opportunity for urban designers and transportation planners to understand how people walk and to improve our cities to be less dependent on the automobile.",
+  "keywords": [
+    "Walking",
+    "automated pedestrian counting",
+    "urban design",
+    "thermal comfort"
+  ],
+  "category": "Research"
+}

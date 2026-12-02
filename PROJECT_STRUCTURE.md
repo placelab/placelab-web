@@ -1,90 +1,67 @@
-# 도시설계 연구실 (Urban Design Lab) — Next.js Website
+# placeLab 홈페이지 — 구조와 콘텐츠 업데이트
 
-## 프로젝트 구조
+Next.js 사이트이며 Vercel이 `main` 브랜치를 자동 배포한다.
+콘텐츠(프로젝트·구성원·소식·첫 화면 이미지)는 이 레포의 `public/content/`에 들어 있다.
 
-```
-urban-lab-web/
-├── next.config.js              # 정적 export + GitHub Pages 설정
-├── tailwind.config.js          # Tailwind 커스텀 테마
-├── package.json
-├── tsconfig.json
-│
-├── public/
-│   └── images/                 # 전역 이미지 (로고, 배경 등)
-│
-├── src/
-│   ├── app/
-│   │   ├── layout.tsx          # 루트 레이아웃 (Header + Footer)
-│   │   ├── page.tsx            # Home
-│   │   ├── about/
-│   │   │   └── page.tsx        # About (교수 + 연구원)
-│   │   ├── research/
-│   │   │   └── page.tsx        # Research 프로젝트 목록
-│   │   ├── design/
-│   │   │   └── page.tsx        # Design 프로젝트 목록
-│   │   └── news/
-│   │       └── page.tsx        # News / Instagram 피드
-│   │
-│   ├── components/
-│   │   ├── Header.tsx          # 네비게이션
-│   │   ├── Footer.tsx          # 푸터
-│   │   ├── ProjectGrid.tsx     # 프로젝트 그리드 (공용 컴포넌트)
-│   │   ├── TagFilter.tsx       # 태그 필터링 UI
-│   │   └── ProjectCard.tsx     # 개별 프로젝트 카드
-│   │
-│   ├── lib/
-│   │   ├── projects.ts         # ★ 핵심: 파일시스템 기반 프로젝트 로더
-│   │   └── types.ts            # TypeScript 타입 정의
-│   │
-│   └── data/
-│       └── projects/
-│           ├── research/       # 연구 프로젝트 폴더들
-│           │   ├── smart-city-platform/
-│           │   │   ├── info.json
-│           │   │   ├── thumbnail.jpg
-│           │   │   └── gallery-01.jpg
-│           │   └── pedestrian-network/
-│           │       ├── info.json
-│           │       └── thumbnail.jpg
-│           │
-│           └── design/         # 디자인 프로젝트 폴더들
-│               ├── waterfront-masterplan/
-│               │   ├── info.json
-│               │   └── thumbnail.jpg
-│               └── station-plaza/
-│                   ├── info.json
-│                   └── thumbnail.jpg
-```
-
-## 핵심 원리: 프로젝트 자동 동기화
+## 콘텐츠가 사이트에 반영되는 흐름
 
 ```
-[/data/projects/research/] ──build time──▶ getProjects('research')
-         │                                        │
-    폴더 자동 스캔                           info.json 파싱
-         │                                        │
-    slug = 폴더명                          → ProjectData[]
-         │                                        │
-    info.json + 이미지                     → 정적 HTML 생성
+원본 폴더 (Synology)          레포                         Vercel
+Hero/ Members/                public/content/              빌드 시
+News/ Projects/   ──sync──▶   (이미지는 웹용으로 축소)  ──push──▶  content.json 생성 → 배포
 ```
 
-**새 프로젝트 추가 = 폴더 하나 생성 + info.json 작성 → 빌드하면 자동 반영**
+1. 원본 폴더에 파일을 넣거나 고친다.
+2. `node scripts/sync-content.mjs <원본폴더> --push` 가 바뀐 파일만 `public/content/`에 반영하고 커밋·푸시한다.
+3. Vercel이 새 커밋을 빌드한다. 빌드 전에 `scripts/build-content.mjs`가 `public/content/`를 읽어
+   `src/generated/content.json`을 만들고, 페이지는 이 파일만 읽는다.
 
-## 설치 및 실행
+사이트는 실행 중에 외부 저장소를 호출하지 않는다. 예외는 소식 페이지의 인스타그램 최신 글(Behold 피드)뿐이다.
 
-```bash
-npx create-next-app@latest urban-lab-web --typescript --tailwind --app --src-dir
-cd urban-lab-web
-npm install
-npm run dev          # 개발 서버
-npm run build        # 정적 빌드 (out/ 폴더 생성)
+## 원본 폴더 규칙
+
+| 폴더 | 내용 |
+|---|---|
+| `Hero/` | 첫 화면 배경 이미지. 방문할 때마다 하나가 무작위로 나온다 |
+| `Projects/Research/프로젝트명/` `Projects/Design/프로젝트명/` | 이미지, `info.json`(선택), `00-abstract.docx`(선택) |
+| `Members/Professor/` | 사진, `Profile.docx`(교수 소개), `placelab.docx`(연구실 소개), `bio.json`(선택) |
+| `Members/Researchers/이름/` | 사진, `bio.docx` (1줄=이름, 2=연도, 3=과정, 4=소속, 5줄부터=소개) |
+| `News/Custom/` | 이미지 + 같은 이름의 `.json` `{ "caption", "date", "link" }` |
+
+프로젝트 폴더:
+
+- 파일명에 `00-main`이 들어간 이미지가 대표 이미지다. 없으면 이름순 첫 이미지.
+- 폴더명 앞의 `1.` 같은 숫자는 정렬 순서이며 제목에서는 빠진다.
+- `info.json` 항목: `title`, `subtitle`, `description`, `year`, `tags`, `thumbnail`, `order`,
+  `visible`(false면 숨김), `team`, `keywords`, `abstract`.
+
+동기화 대상은 이미지(jpg, png, webp, gif, avif)와 `.json`, `.docx`뿐이다. PDF 등 다른 파일과
+`*-template.docx`는 무시된다.
+
+## 스크립트
+
+| 명령 | 하는 일 |
+|---|---|
+| `npm run sync -- <원본폴더> [--push] [--dry-run]` | 원본 → `public/content/` 동기화. 이미지는 긴 변 2000px로 축소 |
+| `npm run content` | `public/content/` → `src/generated/content.json` (dev·build 전에 자동 실행) |
+| `npm run dev` / `npm run build` | 개발 서버 / 빌드 |
+
+원본에서 지운 파일은 다음 동기화 때 사이트에서도 지워진다. 원본 폴더에 `Projects/`가 없으면
+(드라이브 미연결 등) 동기화는 아무것도 하지 않고 중단한다.
+
+## 인스타그램
+
+- 소식 페이지는 Behold 피드의 최신 글을 1시간마다 가져와 보관분과 합쳐 보여준다 (Vercel 환경변수 `BEHOLD_FEED_ID`).
+- `.github/workflows/instagram-archive.yml`이 매주 새 글을 `public/content/News/instagram-posts.json`에 보관한다
+  (레포 Secrets의 `BEHOLD_FEED_ID` 필요). 이 파일은 레포가 관리하며 동기화가 덮어쓰지 않는다.
+
+## 주요 파일
+
 ```
-
-## GitHub Pages 배포
-
-```bash
-npm install --save-dev gh-pages
-npx gh-pages -d out
+scripts/sync-content.mjs       원본 폴더 → public/content
+scripts/build-content.mjs      public/content → src/generated/content.json
+scripts/archive-instagram.mjs  인스타그램 글 보관
+src/lib/content.ts             페이지가 쓰는 데이터 접근 함수
+src/app/                       페이지 (/, /research, /design, /about, /news)
+public/content/                콘텐츠 (동기화 결과물 — 직접 고치지 말 것)
 ```
-
-또는 GitHub Actions 사용 (권장) → `.github/workflows/deploy.yml` 참조

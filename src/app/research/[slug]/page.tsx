@@ -1,10 +1,8 @@
-import { getProjects } from '@/lib/dropbox';
+import { getProjects } from '@/lib/content';
 import ProjectDetailPage from '@/components/ProjectDetailPage';
 
-export const revalidate = 3600;
-
-export async function generateStaticParams() {
-  const projects = await getProjects('research');
+export function generateStaticParams() {
+  const projects = getProjects('research');
   return projects.map((p) => ({ slug: p.slug }));
 }
 
