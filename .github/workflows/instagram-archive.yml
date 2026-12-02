@@ -1,10 +1,10 @@
 name: Instagram archive
 
-# 매주 Behold 피드의 새 인스타그램 글을 public/content/News/instagram-posts.json 에 보관한다.
+# 매일 Behold 피드의 새 인스타그램 글과 사진을 public/content/News/ 에 보관한다.
 # 레포 Secrets 에 BEHOLD_FEED_ID 가 있어야 동작한다 (없으면 건너뜀).
 on:
   schedule:
-    - cron: '0 0 * * 1' # 월요일 09:00 KST
+    - cron: '0 21 * * *' # 매일 06:00 KST
   workflow_dispatch:
 
 permissions:
@@ -24,10 +24,10 @@ jobs:
         run: node scripts/archive-instagram.mjs
       - name: Commit if changed
         run: |
-          if [ -n "$(git status --porcelain -- public/content/News/instagram-posts.json)" ]; then
+          if [ -n "$(git status --porcelain -- public/content/News)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/content/News/instagram-posts.json
+            git add public/content/News/instagram-posts.json public/content/News/Instagram
             git commit -m "content: archive new Instagram posts"
             git push
           fi

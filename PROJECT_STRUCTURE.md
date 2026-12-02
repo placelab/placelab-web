@@ -51,16 +51,21 @@ News/ Projects/   ──sync──▶   (이미지는 웹용으로 축소)  ─�
 
 ## 인스타그램
 
-- 소식 페이지는 Behold 피드의 최신 글을 1시간마다 가져와 보관분과 합쳐 보여준다 (Vercel 환경변수 `BEHOLD_FEED_ID`).
-- `.github/workflows/instagram-archive.yml`이 매주 새 글을 `public/content/News/instagram-posts.json`에 보관한다
-  (레포 Secrets의 `BEHOLD_FEED_ID` 필요). 이 파일은 레포가 관리하며 동기화가 덮어쓰지 않는다.
+- `.github/workflows/instagram-archive.yml`이 매일 Behold 피드의 새 글을 보관한다 (레포 Secrets의 `BEHOLD_FEED_ID` 필요).
+  글 목록은 `public/content/News/instagram-posts.json`, 사진은 `public/content/News/Instagram/`에 저장된다.
+  둘 다 레포가 관리하며 동기화가 덮어쓰거나 지우지 않는다.
+- 소식 페이지는 보관분을 보여주고, 아직 보관되지 않은 최신 글만 Behold 피드에서 1시간마다 가져와 덧붙인다
+  (Vercel 환경변수 `BEHOLD_FEED_ID`).
+- 과거 글 전체는 인스타그램 "내 정보 다운로드"(JSON 형식) 폴더로 한 번에 가져올 수 있다:
+  `node scripts/import-instagram-export.mjs <내보내기 폴더>`. 내보내기에는 글 주소가 없어 링크 없이 들어간다.
 
 ## 주요 파일
 
 ```
 scripts/sync-content.mjs       원본 폴더 → public/content
 scripts/build-content.mjs      public/content → src/generated/content.json
-scripts/archive-instagram.mjs  인스타그램 글 보관
+scripts/archive-instagram.mjs  인스타그램 새 글·사진 보관
+scripts/import-instagram-export.mjs  인스타그램 내보내기 폴더 → 보관분
 src/lib/content.ts             페이지가 쓰는 데이터 접근 함수
 src/app/                       페이지 (/, /research, /design, /about, /news)
 public/content/                콘텐츠 (동기화 결과물 — 직접 고치지 말 것)

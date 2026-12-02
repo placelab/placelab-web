@@ -18,7 +18,7 @@
  *   - .json / .docx 는 그대로 복사
  *   - 그 밖의 파일(pdf, py, 템플릿 등)은 무시
  *   - 원본에서 지워진 파일은 public/content 에서도 지운다
- *   - News/instagram-posts.json 은 레포가 관리한다 (없을 때만 처음 한 번 복사, 이후 덮어쓰거나 지우지 않음)
+ *   - News/instagram-posts.json 과 News/Instagram/ 은 레포가 관리한다 (없을 때만 처음 한 번 복사, 이후 덮어쓰거나 지우지 않음)
  *   - 파일 이름은 NFC로 정규화 (macOS의 한글 자모 분리 이름 방지)
  */
 
@@ -35,7 +35,7 @@ const TOP_FOLDERS = ['Hero', 'Members', 'News', 'Projects'];
 const IMAGE_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif']);
 const COPY_EXT = new Set(['.json', '.docx']);
 /** 레포가 직접 관리하는 파일 — 원본으로 덮어쓰거나 지우지 않는다 */
-const REPO_OWNED = new Set(['News/instagram-posts.json']);
+const REPO_OWNED = { has: (rel) => rel === 'News/instagram-posts.json' || rel.startsWith('News/Instagram/') };
 
 // ─── 인자 ───────────────────────────────────────────────
 const args = process.argv.slice(2);

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { getStoredNews, type NewsPost } from '@/lib/content';
 
-// 인스타그램 최신 글은 Behold 피드에서 1시간마다 다시 가져온다
+// 아직 보관되지 않은 인스타그램 최신 글은 Behold 피드에서 1시간마다 다시 가져온다
 export const revalidate = 3600;
 
 type Post = NewsPost;
@@ -42,14 +42,14 @@ export default async function NewsPage() {
   const { archive, custom: customPosts } = getStoredNews();
   const live = await getLiveInstagramPosts();
 
-  // 최신 피드 + 보관분 (같은 글은 한 번만, 피드 쪽 정보 우선)
-  const seen = new Set<string>();
-  const instagramPosts = [...live, ...archive].filter((p) => {
-    if (!p.permalink) return true;
-    if (seen.has(p.permalink)) return false;
-    seen.add(p.permalink);
-    return true;
-  });
+  // 보관분(사진이 레포 안에 있음) + 아직 보관되지 않은 최신 글. 같은 글은 게시 시각으로 구분한다.
+  const epochOf = (ts: string) => Math.floor(new Date(ts).getTime() / 1000);
+  const liveByTime = new Map(live.map((p) => [epochOf(p.timestamp), p]));
+  const archivedTimes = new Set(archive.map((p) => epochOf(p.timestamp)));
+  const instagramPosts = [
+    ...archive.map((p) => ({ ...p, permalink: p.permalink ?? liveByTime.get(epochOf(p.timestamp))?.permalink })),
+    ...live.filter((p) => !archivedTimes.has(epochOf(p.timestamp))),
+  ];
 
   // 날짜 내림차순 정렬
   const allPosts = [...instagramPosts, ...customPosts].sort(
