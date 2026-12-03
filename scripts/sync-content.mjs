@@ -187,6 +187,7 @@ async function main() {
         if (!DRY) {
           fs.mkdirSync(path.dirname(destAbs), { recursive: true });
           fs.copyFileSync(s.abs, destAbs);
+          fs.chmodSync(destAbs, 0o644); // 원본의 실행 권한이 따라오지 않게
         }
       }
       continue;
@@ -214,9 +215,11 @@ async function main() {
       } catch (e) {
         console.warn(`⚠️  이미지 변환 실패, 원본 그대로 복사: ${s.rel} (${e.message})`);
         fs.copyFileSync(s.abs, destAbs);
+        fs.chmodSync(destAbs, 0o644); // 원본의 실행 권한이 따라오지 않게
       }
     } else {
       fs.copyFileSync(s.abs, destAbs);
+      fs.chmodSync(destAbs, 0o644); // 원본의 실행 권한이 따라오지 않게
     }
   }
 
