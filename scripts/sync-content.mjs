@@ -87,6 +87,9 @@ function walk(dirAbs, relParts, out) {
     if (isIgnoredName(entry.name)) continue;
     const abs = path.join(dirAbs, entry.name);
     const parts = [...relParts, nfc(entry.name)];
+    // 원본의 News/Instagram/ 은 읽지 않는다 — 인스타그램 내보내기 원본(메시지·로그인 기록 포함)을 두는 곳이라
+    // 공개 사이트로 복사되면 안 된다. 사이트용 사진은 import-instagram-export.mjs 가 따로 만든다.
+    if (parts.join('/') === 'News/Instagram') continue;
     if (entry.isDirectory()) {
       walk(abs, parts, out);
     } else if (entry.isFile()) {
