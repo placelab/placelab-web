@@ -1,0 +1,18 @@
+{
+  "title": "북한산 고도지구",
+  "subtitle": "Performance-Based Approach",
+  "abstract": "북한산의 경관을 보존하기 위해 설정된 획일적인 높이제한은 북한산의 스카이라인을 지켜왔지만, 동시에 주변 지역의 개발과 재생을 제약해왔다. 이 프로젝트는 높이 자체를 일률적으로 제한하는 방식에서 벗어나, 북한산 경관에 미치는 영향과 성능을 기준으로 적정 높이를 판단하는 Performance-Based Approach를 제안한다. 북한산과의 관계, 주요 조망점에서의 가시성, 스카이라인 변화, 주변 도시조직과의 관계 등을 종합적으로 검토하여 장소에 따라 다른 높이와 형태를 허용함으로써, “얼마나 낮게 지을 것인가”가 아니라 “어떤 높이와 형태라면 북한산의 경관을 보존하면서 지역의 재생을 가능하게 할 수 있는가”를 탐색한다.",
+  "team": {
+    "members": [
+      {
+        "role": "Designer in Charge",
+        "name": "Jae Min Lee"
+      },
+      {
+        "role": "Designers",
+        "name": "Minsuk Kim, Junghan Oh, Junggyun Ha, Jeongwoo Jeon"
+      }
+    ]
+  },
+  "category": "Design"
+}
